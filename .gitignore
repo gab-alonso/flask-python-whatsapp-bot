@@ -25,6 +25,8 @@ Thumbs.db
 
 # Project specific
 logs/
-*.logthreads.db
+*.log
+threads.db
 threads.db-shm
 threads.db-wal
+docs/
